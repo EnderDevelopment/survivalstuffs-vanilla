@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "survivalstuffs",
+  "version": "1.0.0",
+  "name": "Survival Stuffs",
+  "description": "Performance-focused companion for the Survival Stuffs modpack. Enhances vanilla visuals with a built-in resource pack and provides a live performance HUD.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.survivalstuffs.SurvivalStuffsMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

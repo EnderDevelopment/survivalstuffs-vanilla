@@ -1,0 +1,7 @@
+# Survival Stuffs - built-in resource pack layout
+
+The "Vanilla+" visual pack is delivered as `survivalstuffs-vanilla-plus.zip` in the
+game's `resourcepacks` folder and auto-enabled on first launch by `ModPacks`.
+This mod jar only ships the code; the zip is provided separately by the modpack
+distribution. Texture work (SVG sources) lives under
+`src/main/resources/assets/survivalstuffs/textures/`.
